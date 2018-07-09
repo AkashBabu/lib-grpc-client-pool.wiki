@@ -47,4 +47,4 @@ export const { RPC_Hi, RPC_ReadStream, RPC_WriteStream, RPC_BothStream } = clien
 ```
 
 Now the above code would result in exporting the methods RPC_Hi, RPC_ReadStream, RPC_WriteStream & RPC_BothStream just like you would expose in the normal libraries, but the advantage that one might find in here is that each methods is wrapped with connection pool hidden under the hood.   
-Also note that the client need not have to worry about importing or loading the gRPC file at their end, instead they can directly call the exported methods just like invoking locally declared methods -> Actual RPC type :stuck_out_tongue_winking_eye:
+Also note that the client need not have to worry about importing or loading the gRPC file at their end, instead they can directly call the exported methods just like invoking locally declared methods ( Actual RPC type :stuck_out_tongue_winking_eye:)
