@@ -8,5 +8,6 @@ Currently there are only 2 connection states maintained viz:
 * BUSY - This is used to `reserve` a connection in the pool
 
 ### Abstraction of methods
-...In progress
+This library provides an easier way to segregate `RPC Namespaces` w.r.t the rest of the namespaces and hence improving Readability.  
+Every gRPC Methods is wrapped over a function that takes care of connection pooling. Hence leaving the user with the same code/usage as before
 
